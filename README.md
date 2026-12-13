@@ -1,13 +1,9 @@
 # Crystal Windows preview
 
-[Download Build 98](https://github.com/justicefrangipane/crystal-updates/releases/tag/build-98)
+[Download Build 106](https://github.com/justicefrangipane/crystal-updates/releases/tag/build-106)
 
+If a game or drawing session stutters, open the floating Crystal menu on the viewing PC and select **Health → Check Wi-Fi**. You can see how many times video delivery paused in the last 30 seconds, the longest gap, and whether the interruptions follow a pattern. Crystal also shows Wi-Fi band information when available and suggests a next step.
 
-- Pinch to zoom and drag with two fingers to pan while Zoom mode is on.
-- Double-tap with two fingers to switch between Fit and 150%, or choose Fit to reset the view.
-- The wider Crystal menu puts connection health first, with a likely cause and a suggested next step.
-- Find Touch + stylus, Display, Files and other controls in organized parent and child menus.
-- Green, orange and red indicators show stream health. Gray means Crystal is still checking.
-- Hover over the floating Crystal icon for stats, or choose Pin stats to keep them visible.
+For a useful comparison, move through the same scene for a minute on each connection. Check Wi-Fi leaves your network settings alone. A gap in video delivery can have several causes.
 
-Windows x64 and ARM64 preview. Zoom starts off for each new stream. Saved connections and setup choices are preserved. Physical Surface gesture testing is pending; iPhone/iPad integration requires a separate Apple update.
+This Windows preview supports x64 and ARM64. Setup keeps your saved connections and settings. The iPad menu requires a separate viewer update. Physical Surface testing is pending.
