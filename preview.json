@@ -9,12 +9,12 @@
         "x64",
         "arm64"
       ],
-      "build": 98,
-      "release_url": "https://github.com/justicefrangipane/crystal/releases/tag/build-98",
+      "build": 106,
+      "release_url": "https://github.com/justicefrangipane/crystal/releases/tag/build-106",
       "download": {
-        "url": "https://github.com/justicefrangipane/crystal-updates/releases/download/build-98/Crystal-Build-98-Setup.exe",
-        "sha256": "99aa2a295390c80214d703ee3c0160fb184d2842281f9ab2a4da21053dbbe3ab",
-        "size": 175219200
+        "url": "https://github.com/justicefrangipane/crystal-updates/releases/download/build-106/Crystal-Build-106-Setup.exe",
+        "sha256": "2161cda634c8f12c96fe693b49bc9ee7140d1d0328b5e1fc33557f8e6f5aeba6",
+        "size": 244881408
       }
     }
   ]
